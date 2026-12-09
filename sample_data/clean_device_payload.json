@@ -1,0 +1,19 @@
+{
+    "transaction_id": "tx_987654321",
+    "device": {
+        "os": "Android 14",
+        "is_rooted": false,
+        "bootloader_unlocked": false
+    },
+    "location": {
+        "latitude": 10.7295,
+        "longitude": 106.7218,
+        "is_mock_location": false,
+        "timezone": "Asia/Ho_Chi_Minh"
+    },
+    "network": {
+        "ip_country": "VN",
+        "is_vpn_or_proxy": false
+    },
+    "risk_outcome": "PASSED"
+}
