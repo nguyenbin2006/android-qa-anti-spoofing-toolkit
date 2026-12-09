@@ -1,0 +1,657 @@
+--------- beginning of main
+12-09 15:17:09.074 19635 19635 W BloksDeviceGpuM: type=1400 audit(0.0:3945362): avc: granted { execute } for path="/data/data/com.facebook.orca/lib-compressed/libbloks_gpu_query.so" dev="sda12" ino=3226949 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:09.148 19635 19735 D vulkan  : searching for layers in '/data/app/~~8z9GNeUqs4D8VFbmnpHAjw==/com.facebook.orca-opEDfmliwdwA6HjDM-wbfg==/lib/arm64'
+12-09 15:17:09.151 19635 19735 D vulkan  : searching for layers in '/data/app/~~8z9GNeUqs4D8VFbmnpHAjw==/com.facebook.orca-opEDfmliwdwA6HjDM-wbfg==/base.apk!/lib/arm64-v8a'
+12-09 15:17:09.156 19635 19735 D vulkan  : searching for layers in '/data/app/~~8z9GNeUqs4D8VFbmnpHAjw==/com.facebook.orca-opEDfmliwdwA6HjDM-wbfg==/split_arsegmentation.apk!/lib/arm64-v8a'
+12-09 15:17:09.156 19635 19735 D vulkan  : searching for layers in '/data/app/~~8z9GNeUqs4D8VFbmnpHAjw==/com.facebook.orca-opEDfmliwdwA6HjDM-wbfg==/split_arservicesforexpressionfitting.apk!/lib/arm64-v8a'
+12-09 15:17:09.156 19635 19735 D vulkan  : searching for layers in '/data/app/~~8z9GNeUqs4D8VFbmnpHAjw==/com.facebook.orca-opEDfmliwdwA6HjDM-wbfg==/split_arservicesforruntimerigmapping.apk!/lib/arm64-v8a'
+12-09 15:17:09.156 19635 19735 D vulkan  : searching for layers in '/data/app/~~8z9GNeUqs4D8VFbmnpHAjw==/com.facebook.orca-opEDfmliwdwA6HjDM-wbfg==/split_executorch.apk!/lib/arm64-v8a'
+12-09 15:17:09.156 19635 19735 D vulkan  : searching for layers in '/data/app/~~8z9GNeUqs4D8VFbmnpHAjw==/com.facebook.orca-opEDfmliwdwA6HjDM-wbfg==/split_i18n_en_GB.apk!/lib/arm64-v8a'
+12-09 15:17:09.156 19635 19735 D vulkan  : searching for layers in '/data/app/~~8z9GNeUqs4D8VFbmnpHAjw==/com.facebook.orca-opEDfmliwdwA6HjDM-wbfg==/split_i18n_vi_VN.apk!/lib/arm64-v8a'
+12-09 15:17:09.166 19635 19735 I AdrenoVK-0: ===== BEGIN DUMP OF OVERRIDDEN SETTINGS =====
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: ===== END DUMP OF OVERRIDDEN SETTINGS =====
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: QUALCOMM build          : 559e78c, Ib9d997268a
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: Build Date              : 10/13/20
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: Shader Compiler Version : EV031.32.02.02
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: Local Branch            : 
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: Remote Branch           : 
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: Remote Branch           : 
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: Reconstruct Branch      : 
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: Build Config            : S P 10.0.7 AArch64
+12-09 15:17:09.167 19635 19735 I AdrenoVK-0: Driver Path             : /vendor/lib64/hw/vulkan.adreno.so
+--------- beginning of system
+12-09 15:17:09.213  1606  4310 I ActivityManager: Killing 18255:com.google.android.projection.gearhead:projection/u0a147 (adj 995): empty #19
+12-09 15:17:09.214  1606  4310 I chatty  : uid=1000(system) Binder:1606_E expire 7 lines
+12-09 15:17:09.251   795   795 I Zygote  : Process 18255 exited due to signal 9 (Killed)
+12-09 15:17:10.201 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:17:10.201 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:17:10.201 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:17:10.207 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:17:10.220   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:10.306   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:10.430  1606  2116 I chatty  : uid=1000(system) InputReader expire 12 lines
+12-09 15:17:10.431  1606  2115 I chatty  : uid=1000(system) InputDispatcher expire 15 lines
+12-09 15:17:10.503   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:10.557   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:10.570   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.073   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.086   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.090   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.136   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.659   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.716 19635 19801 E msgr.msys: E[ADNSUCTIMHO stats]_MCIStateLogSprocInfoIfTooLong(5457)=>Sproc (functionId = 5501180543266089933) took too much time, latency = 1621131457[ns], app_state = 0, enter_app_state = 0, leave_app_state = 0
+12-09 15:17:11.737 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:17:11.858  1606  2785 D InputMethodManagerService: hideSoftInput flags:0 uid:10089 pid:13281
+12-09 15:17:11.860  1606  4310 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.google.android.deskclock/com.android.deskclock.DeskClock bnds=[291,1081][429,1277]} from uid 10089
+12-09 15:17:11.860  1606  1812 I chatty  : uid=1000(system) android.display expire 2 lines
+12-09 15:17:11.871   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.871  1606  4310 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag falsestateINITIALIZING
+12-09 15:17:11.871  1606  4310 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag truestateINITIALIZING
+12-09 15:17:11.873  1606  4310 E ANDR-PERF-JNI: com_qualcomm_qtiperformance_native_perf_io_prefetch_start
+12-09 15:17:11.874   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.878   927   944 E ANDR-IOP: io prefetch is disabled
+12-09 15:17:11.880  1606  4310 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:17:11.880  1606  4310 D CompatibilityInfo: applicationDensity - 303
+12-09 15:17:11.880  1606  4310 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:17:11.881  1606  4310 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag truestateRESUMED
+12-09 15:17:11.881  1606  4310 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag truestatePAUSING
+12-09 15:17:11.881  1606  4310 D ActivityTrigger: ActivityTrigger activityPauseTrigger 
+12-09 15:17:11.881  1606  4310 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag falsestatePAUSING
+12-09 15:17:11.883  1606  4310 W ActivityTaskManager: Request to remove task ignored for non-existent task 1192
+12-09 15:17:11.887  1606  1812 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10157; state: DISABLED
+12-09 15:17:11.888  1606  1812 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10157; state: ENABLED
+12-09 15:17:11.888  1606  1829 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10157; state: ENABLED
+12-09 15:17:11.891  1606  1606 W ActivityManager: Unable to start service Intent { act=android.service.appprediction.AppPredictionService cmp=com.android.intelligence/.AppPredictionService } U=0: not found
+12-09 15:17:11.892  1606  1606 W RemoteAppPredictionService: could not bind to Intent { act=android.service.appprediction.AppPredictionService cmp=com.android.intelligence/.AppPredictionService } using flags 67108865
+12-09 15:17:11.894  1606  2619 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag truestatePAUSED
+12-09 15:17:11.895  1606  2619 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag falsestatePAUSED
+12-09 15:17:11.895  1606  2619 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag truestateRESUMED
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: onActivityLaunched during UNKNOWN.
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: java.lang.Throwable: EventSequenceValidator#getStackTrace
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at com.google.android.startop.iorap.EventSequenceValidator.logWarningWithStackTrace(EventSequenceValidator.java:260)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at com.google.android.startop.iorap.EventSequenceValidator.onActivityLaunched(EventSequenceValidator.java:149)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at com.android.server.wm.LaunchObserverRegistryImpl.handleOnActivityLaunched(LaunchObserverRegistryImpl.java:157)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at com.android.server.wm.LaunchObserverRegistryImpl.lambda$N4yglG_OF57d3bgQ6mjdkz6ua5c(Unknown Source:0)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at com.android.server.wm.-$$Lambda$LaunchObserverRegistryImpl$N4yglG_OF57d3bgQ6mjdkz6ua5c.accept(Unknown Source:10)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at com.android.internal.util.function.pooled.PooledLambdaImpl.doInvoke(PooledLambdaImpl.java:292)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at com.android.internal.util.function.pooled.PooledLambdaImpl.invoke(PooledLambdaImpl.java:201)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at com.android.internal.util.function.pooled.OmniFunction.run(OmniFunction.java:97)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at android.os.Looper.loop(Looper.java:223)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-09 15:17:11.900  1606  1812 D EventSequenceValidator: 	at com.android.server.ServiceThread.run(ServiceThread.java:44)
+12-09 15:17:11.904   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.908   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.916  1606  2619 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:17:11.916  1606  2619 D CompatibilityInfo: applicationDensity - 303
+12-09 15:17:11.916  1606  2619 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:17:11.919 32340 32340 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-09 15:17:11.919 32340 32340 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-09 15:17:11.921   795   795 D Zygote  : Forked child process 19833
+12-09 15:17:11.922   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.923  1606  1829 I ActivityManager: Start proc 19833:com.google.android.deskclock/u0a157 for pre-top-activity {com.google.android.deskclock/com.android.deskclock.DeskClock}
+12-09 15:17:11.925   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.937  1606  4310 I InputDispatcher: Focus left window: Window{6e23e11 u0 com.vinsmart.launcher/com.android.searchlauncher.SearchLauncher} in display 0
+12-09 15:17:11.938   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.941   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.946 19833 19833 E droid.deskcloc: Not starting debugger since process cannot load the jdwp agent.
+12-09 15:17:11.954   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.955 32340 19845 D AdvertisingIdClient: AdvertisingIdClient already created.
+12-09 15:17:11.955 32340 19845 D AdvertisingIdClient: AdvertisingIdClient is not bounded. Starting to bind it...
+12-09 15:17:11.957   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.958  1606  2619 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:17:11.958  1606  2619 D CompatibilityInfo: applicationDensity - 303
+12-09 15:17:11.958  1606  2619 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:17:11.961 32340 19845 D AdvertisingIdClient: AdvertisingIdClient is bounded
+12-09 15:17:11.963 32340 19845 I AdvertisingIdClient: shouldSendLog 2996687134
+12-09 15:17:11.963 32340 19845 I AdvertisingIdClient: GetInfoInternal elapse 8ms
+12-09 15:17:11.964  1606  2619 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:17:11.964  1606  2619 D CompatibilityInfo: applicationDensity - 303
+12-09 15:17:11.964  1606  2619 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:17:11.966  1606  2619 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:17:11.966  1606  2619 D CompatibilityInfo: applicationDensity - 303
+12-09 15:17:11.966  1606  2619 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:17:11.966  1606  2619 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag truestateRESUMED
+12-09 15:17:11.967  1606  2619 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag falsestateRESUMED
+12-09 15:17:11.970   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.973   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:11.984 32340 32340 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.presencemanager.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-09 15:17:11.997 11098 11098 I daox    : onPause
+12-09 15:17:11.998 11098 11098 I dagn    : onPause
+12-09 15:17:11.999 11098 11098 W evuy    : measuring already stopped.
+12-09 15:17:12.000 32340 32340 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-09 15:17:12.004   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.021   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.021 32340 19862 I NetworkScheduler: (REDACTED) Error inserting %s
+12-09 15:17:12.025   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.033 19833 19833 W droid.deskcloc: JIT profile information will not be recorded: profile file does not exist.
+12-09 15:17:12.038   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.042   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.043 19833 19833 I Perf    : Connecting to perf service.
+12-09 15:17:12.048 19833 19833 D Perf    : sIsPlatformOrPrivApp is false
+12-09 15:17:12.052 19833 19833 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-09 15:17:12.052 19833 19833 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-09 15:17:12.054   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.091   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.100 19833 19833 W droid.deskcloc: Class hbk failed lock verification and will run slower.
+12-09 15:17:12.100 19833 19833 W droid.deskcloc: Common causes for lock verification issues are non-optimized dex code
+12-09 15:17:12.100 19833 19833 W droid.deskcloc: and incorrect proguard optimizations.
+12-09 15:17:12.104   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.115  1606  2785 D CompatibilityChangeReporter: Compat change id reported: 136274596; UID 10157; state: ENABLED
+12-09 15:17:12.121   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.124  1606  2619 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:17:12.124  1606  2619 D CompatibilityInfo: applicationDensity - 303
+12-09 15:17:12.124  1606  2619 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:17:12.124   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.126 32340 32340 D WearableService: Creating wearable service asynchronously.
+12-09 15:17:12.128 19833 19833 D Perf    : Checking performance events for: pid: 0 pkg: com.google.android.deskclock opcode: 2 lat: 160 CodePath: /data/app/~~az-eSWfi-yw_KlrJd6JJVw==/com.google.android.deskclock-LunLVzPJTQBc3y1SjC2rrw==
+12-09 15:17:12.137   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.138   976  1056 W DisplayIdentification: Invalid EDID: falling back to serial number due to missing display name.
+12-09 15:17:12.139   976  1056 W DisplayIdentification: Invalid EDID: falling back to ASCII text due to missing serial number.
+12-09 15:17:12.141   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.142 19833 19870 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-09 15:17:12.145 19833 19870 I TetheringManager: registerTetheringEventCallback:com.google.android.deskclock
+12-09 15:17:12.152 19833 19875 D WM-ForceStopRunnable: The default process name was not specified.
+12-09 15:17:12.154   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.154 19833 19875 D WM-ForceStopRunnable: Performing cleanup operations.
+12-09 15:17:12.156 32340   983 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-09 15:17:12.156 32340   983 I WearableService: Wearable Services not starting. Wear is not available on this device: MISSING_COMPANION_APP
+12-09 15:17:12.158   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.165 32340 32362 W WearableService: onGetService: Wear is not available on this device. Calling package: com.google.android.deskclock
+12-09 15:17:12.170   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.174   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.178 19833 19833 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-09 15:17:12.187   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.241   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.250 32340 32362 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.250 32340 32362 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.250 32340 32362 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.251 32340 32362 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.254   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.257   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.258 32340 32362 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:12.266 32340  4896 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.266 32340  4896 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.270   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.274   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.278 32340  4896 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.279 32340  4896 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.282 32340 32362 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.282 32340 32362 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.283 32340 32362 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.283 32340 32362 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.287   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.288 32340 32362 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:12.291   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.302 32340 32362 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:12.310   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.324   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.325 32340 32362 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.325 32340 32362 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.326 32340 32362 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.327 32340 32362 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.329 32340  4896 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:12.369   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.372   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.384 32340  4896 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.384 32340  4896 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.385 32340  4896 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.385 32340  4896 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.386   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.389   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.389 32340 32362 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.390 32340 32362 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.391 32340 32362 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.392 32340 32362 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.394 32340  4896 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:12.396 32340  4896 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:12.403   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.473   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.478  2638  3327 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:17:12.483 19833 19833 W WorkProfileController: Not running on work profile, skipping.
+12-09 15:17:12.486   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.541   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.546 31927 31998 I exwj    : Acquiring account-switch locks.
+12-09 15:17:12.553 31927 31998 I exwj    : Acquired account-switch Mutex.
+12-09 15:17:12.554   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.558   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.559 31927 32070 W DynamiteModule: Local module descriptor class for com.google.android.gms.googlecertificates not found.
+12-09 15:17:12.561 19833 19871 I AdrenoGLES-0: QUALCOMM build                   : 559e78c, Ib9d997268a
+12-09 15:17:12.561 19833 19871 I AdrenoGLES-0: Build Date                       : 10/13/20
+12-09 15:17:12.561 19833 19871 I AdrenoGLES-0: OpenGL ES Shader Compiler Version: EV031.32.02.02
+12-09 15:17:12.561 19833 19871 I AdrenoGLES-0: Local Branch                     : 
+12-09 15:17:12.561 19833 19871 I AdrenoGLES-0: Remote Branch                    : 
+12-09 15:17:12.561 19833 19871 I AdrenoGLES-0: Remote Branch                    : 
+12-09 15:17:12.561 19833 19871 I AdrenoGLES-0: Reconstruct Branch               : 
+12-09 15:17:12.561 19833 19871 I AdrenoGLES-0: Build Config                     : S P 10.0.7 AArch64
+12-09 15:17:12.561 19833 19871 I AdrenoGLES-0: Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+12-09 15:17:12.566 19833 19871 I AdrenoGLES-0: PFP: 0x016ee190, ME: 0x00000000
+12-09 15:17:12.571   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.575   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.584 31927 32070 W earchbox:searc: ClassLoaderContext classpath size mismatch. expected=15, found=0 (DLC[];PCL[base.apk*4216006436:base.apk!classes2.dex*2068405825:base.apk!classes3.dex*3493435806:base.apk!classes4.dex*656420046:base.apk!classes5.dex*2275227950:base.apk!classes6.dex*2584849411:base.apk!classes7.dex*675384446:base.apk!classes8.dex*3853881028:base.apk!classes9.dex*3771799363:base.apk!classes10.dex*4020217071:base.apk!classes11.dex*2029080512:base.apk!classes12.dex*3990105220:base.apk!classes13.dex*2001493143:base.apk!classes14.dex*2584185597:base.apk!classes15.dex*1932990633]{PCL[/system/framework/org.apache.http.legacy.jar*4200130476]#PCL[/apex/com.android.extservices/javalib/android.ext.adservices.jar*1727077579]#PCL[/system/framework/com.android.location.provider.jar*3576177463]#PCL[/system/framework/com.android.media.remotedisplay.jar*395467839]#PCL[/apex/com.android.extservices/javalib/android.ext.adservices.jar*1727077579]} | DLC[];PCL[])
+12-09 15:17:12.586   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.588 31927 32070 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:0 and remote module com.google.android.gms.googlecertificates:7
+12-09 15:17:12.588 31927 32070 I DynamiteModule: Selected remote version of com.google.android.gms.googlecertificates, version >= 7
+12-09 15:17:12.588 31927 32070 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+12-09 15:17:12.590   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.603   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.604 31927 32070 W System  : ClassLoader referenced unknown path: 
+12-09 15:17:12.604 31927 31998 I exwj    : Releasing account-switch locks.
+12-09 15:17:12.607   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: onActivityLaunchFinished during UNKNOWN.
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: java.lang.Throwable: EventSequenceValidator#getStackTrace
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at com.google.android.startop.iorap.EventSequenceValidator.logWarningWithStackTrace(EventSequenceValidator.java:260)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at com.google.android.startop.iorap.EventSequenceValidator.onActivityLaunchFinished(EventSequenceValidator.java:185)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at com.android.server.wm.LaunchObserverRegistryImpl.handleOnActivityLaunchFinished(LaunchObserverRegistryImpl.java:175)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at com.android.server.wm.LaunchObserverRegistryImpl.lambda$ydfIvw5-WhUBXoBE3G6bnWJ72UQ(Unknown Source:0)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at com.android.server.wm.-$$Lambda$LaunchObserverRegistryImpl$ydfIvw5-WhUBXoBE3G6bnWJ72UQ.accept(Unknown Source:10)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at com.android.internal.util.function.pooled.PooledLambdaImpl.doInvoke(PooledLambdaImpl.java:292)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at com.android.internal.util.function.pooled.PooledLambdaImpl.invoke(PooledLambdaImpl.java:201)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at com.android.internal.util.function.pooled.OmniFunction.run(OmniFunction.java:97)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at android.os.Looper.loop(Looper.java:223)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: 	at com.android.server.ServiceThread.run(ServiceThread.java:44)
+12-09 15:17:12.610  1606  1812 D EventSequenceValidator: dec AccIntentStartedEvents to 3
+12-09 15:17:12.614  1606  1826 D ArtManagerInternalImpl: /data/misc/iorapd/com.google.android.deskclock/76133250/com.android.deskclock.DeskClock/compiled_traces/compiled_trace.pb doesn't exist
+12-09 15:17:12.615  1606  1826 D Perf    : Checking performance events for: pid: 0 pkg: com.google.android.deskclock opcode: 3 lat: 748 CodePath: null
+12-09 15:17:12.616  1606  1826 I ActivityTaskManager: Displayed com.google.android.deskclock/com.android.deskclock.DeskClock: +748ms
+12-09 15:17:12.617  1606  1826 D Perf    : Checking performance events for: pid: 0 pkg: com.google.android.deskclock opcode: 5 lat: 0 CodePath: null
+12-09 15:17:12.620  1606  2785 I InputDispatcher: Focus entered window: Window{d827aef u0 com.google.android.deskclock/com.android.deskclock.DeskClock} in display 0
+12-09 15:17:12.621   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.624   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.630 31927 32070 W earchbox:searc: ClassLoaderContext classpath element checksum mismatch. expected=4216006436, found=385559191 (DLC[];PCL[base.apk*4216006436:base.apk!classes2.dex*2068405825:base.apk!classes3.dex*3493435806:base.apk!classes4.dex*656420046:base.apk!classes5.dex*2275227950:base.apk!classes6.dex*2584849411:base.apk!classes7.dex*675384446:base.apk!classes8.dex*3853881028:base.apk!classes9.dex*3771799363:base.apk!classes10.dex*4020217071:base.apk!classes11.dex*2029080512:base.apk!classes12.dex*3990105220:base.apk!classes13.dex*2001493143:base.apk!classes14.dex*2584185597:base.apk!classes15.dex*1932990633]{PCL[/system/framework/org.apache.http.legacy.jar*4200130476]#PCL[/apex/com.android.extservices/javalib/android.ext.adservices.jar*1727077579]#PCL[/system/framework/com.android.location.provider.jar*3576177463]#PCL[/system/framework/com.android.media.remotedisplay.jar*395467839]#PCL[/apex/com.android.extservices/javalib/android.ext.adservices.jar*1727077579]} | DLC[];PCL[/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk*385559191:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes2.dex*1158837319:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes3.dex*3730027422:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes4.dex*2783143128:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes5.dex*3906008848:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes6.dex*2042795863:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes7.dex*3349302349:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes8.dex*617441939:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes9.dex*1422921398:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes10.dex*208052460:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes11.dex*596796794:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes12.dex*854511173:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes13.dex*1143039008:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes14.dex*1682904851:/data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes15.dex*4044960999]{PCL[/system/framework/org.apache.http.legacy.jar*4200130476]#PCL[/apex/com.android.extservices/javalib/android.ext.adservices.jar*1727077579]})
+12-09 15:17:12.637   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.687   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.689 31927 32070 W earchbox:searc: Found duplicate classes, falling back to extracting from APK : /data/app/~~jgjvafAKba3I4ZTXf_jKkw==/com.google.android.gms-gcILiWPByyoOfc2fmaD41g==/split_GoogleCertificates_installtime.apk
+12-09 15:17:12.690 31927 32070 W earchbox:searc: NOTE: This wastes RAM and hurts startup performance.
+12-09 15:17:12.690 31927 32070 W earchbox:searc: Found duplicated class when checking oat files: 'Landroid/app/AppComponentFactory;' in /data/app/~~jgjvafAKba3I4ZTXf_jKkw==/com.google.android.gms-gcILiWPByyoOfc2fmaD41g==/split_GoogleCertificates_installtime.apk and /data/app/~~VSrnRD2JkVWWqW9YZ8AzoA==/com.google.android.googlequicksearchbox-UAx5lDBUgsDEBg-yL3a5Qw==/base.apk!classes3.dex
+12-09 15:17:12.691   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: Unable to find package info for com.pandora.android
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: android.content.pm.PackageManager$NameNotFoundException: com.pandora.android
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:212)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:184)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at crg.a(PG:20)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cxx.n(PG:18)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cxx.m(PG:130)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cyh.k(PG:35)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cyh.q(PG:1)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cyh.j(PG:11)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cub.w(PG:34)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cdd.af(PG:20)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at av.run(PG:80)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at a.av(PG:8)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at hyr.g(PG:67)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cq.a(PG:11)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cs.e(PG:101)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cc.ax(PG:248)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cc.az(PG:83)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at cc.ak(PG:157)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at bq.run(PG:624)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at android.os.Looper.loop(Looper.java:223)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at android.app.ActivityThread.main(ActivityThread.java:7703)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at java.lang.reflect.Method.invoke(Native Method)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-09 15:17:12.700 19833 19833 W PackageMonitorManagerIm: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:952)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: Unable to find package info for com.calm.android
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: android.content.pm.PackageManager$NameNotFoundException: com.calm.android
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:212)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:184)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at crg.a(PG:20)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cxx.n(PG:18)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cxx.m(PG:130)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cyh.k(PG:35)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cyh.q(PG:1)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cyh.j(PG:11)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cub.w(PG:34)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cdd.af(PG:20)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at av.run(PG:80)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at a.av(PG:8)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at hyr.g(PG:67)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cq.a(PG:11)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cs.e(PG:101)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cc.ax(PG:248)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cc.az(PG:83)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at cc.ak(PG:157)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at bq.run(PG:624)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at android.os.Looper.loop(Looper.java:223)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at android.app.ActivityThread.main(ActivityThread.java:7703)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at java.lang.reflect.Method.invoke(Native Method)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-09 15:17:12.703 19833 19833 W PackageMonitorManagerIm: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:952)
+12-09 15:17:12.704   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.708   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.709  1606  1826 I ActivityTaskManager: Fully drawn com.google.android.deskclock/com.android.deskclock.DeskClock: +849ms
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: onReportFullyDrawn during UNKNOWN.
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: java.lang.Throwable: EventSequenceValidator#getStackTrace
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at com.google.android.startop.iorap.EventSequenceValidator.logWarningWithStackTrace(EventSequenceValidator.java:260)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at com.google.android.startop.iorap.EventSequenceValidator.onReportFullyDrawn(EventSequenceValidator.java:205)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at com.android.server.wm.LaunchObserverRegistryImpl.handleOnReportFullyDrawn(LaunchObserverRegistryImpl.java:184)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at com.android.server.wm.LaunchObserverRegistryImpl.lambda$g-TqGMc_OvX7m1JSCZiUZX1uPFI(Unknown Source:0)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at com.android.server.wm.-$$Lambda$LaunchObserverRegistryImpl$g-TqGMc_OvX7m1JSCZiUZX1uPFI.accept(Unknown Source:10)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at com.android.internal.util.function.pooled.PooledLambdaImpl.doInvoke(PooledLambdaImpl.java:292)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at com.android.internal.util.function.pooled.PooledLambdaImpl.invoke(PooledLambdaImpl.java:201)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at com.android.internal.util.function.pooled.OmniFunction.run(OmniFunction.java:97)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at android.os.Looper.loop(Looper.java:223)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-09 15:17:12.710  1606  1812 D EventSequenceValidator: 	at com.android.server.ServiceThread.run(ServiceThread.java:44)
+12-09 15:17:12.721   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.809   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.812 31927 32070 E DatabaseUtils: Writing exception to parcel
+12-09 15:17:12.812 31927 32070 E DatabaseUtils: java.lang.UnsupportedOperationException
+12-09 15:17:12.812 31927 32070 E DatabaseUtils: 	at com.google.android.apps.gsa.staticplugins.publiccontent.GsaPublicContentProvider.query(PG:532)
+12-09 15:17:12.812 31927 32070 E DatabaseUtils: 	at android.content.ContentProvider.query(ContentProvider.java:1385)
+12-09 15:17:12.812 31927 32070 E DatabaseUtils: 	at android.content.ContentProvider.query(ContentProvider.java:1481)
+12-09 15:17:12.812 31927 32070 E DatabaseUtils: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:279)
+12-09 15:17:12.812 31927 32070 E DatabaseUtils: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:106)
+12-09 15:17:12.812 31927 32070 E DatabaseUtils: 	at android.os.Binder.execTransactInternal(Binder.java:1154)
+12-09 15:17:12.812 31927 32070 E DatabaseUtils: 	at android.os.Binder.execTransact(Binder.java:1123)
+12-09 15:17:12.814 31927  1063 E DatabaseUtils: Writing exception to parcel
+12-09 15:17:12.814 31927  1063 E DatabaseUtils: java.lang.UnsupportedOperationException
+12-09 15:17:12.814 31927  1063 E DatabaseUtils: 	at com.google.android.apps.gsa.staticplugins.publiccontent.GsaPublicContentProvider.query(PG:532)
+12-09 15:17:12.814 31927  1063 E DatabaseUtils: 	at android.content.ContentProvider.query(ContentProvider.java:1385)
+12-09 15:17:12.814 31927  1063 E DatabaseUtils: 	at android.content.ContentProvider.query(ContentProvider.java:1481)
+12-09 15:17:12.814 31927  1063 E DatabaseUtils: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:279)
+12-09 15:17:12.814 31927  1063 E DatabaseUtils: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:106)
+12-09 15:17:12.814 31927  1063 E DatabaseUtils: 	at android.os.Binder.execTransactInternal(Binder.java:1154)
+12-09 15:17:12.814 31927  1063 E DatabaseUtils: 	at android.os.Binder.execTransact(Binder.java:1123)
+12-09 15:17:12.821   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.824   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.827  1606  2785 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag truestateSTOPPING
+12-09 15:17:12.827  1606  2785 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag falsestateSTOPPING
+12-09 15:17:12.834 11098 11098 I daox    : onStop
+12-09 15:17:12.839   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.842   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.844  1606  2785 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag truestateSTOPPED
+12-09 15:17:12.844  1606  2785 V ActivityTaskManager: Calling mServicetracker.OnActivityStateChange with flag falsestateSTOPPED
+12-09 15:17:12.845 11098 11098 I dagn    : onStop
+12-09 15:17:12.846  1606  2778 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-09 15:17:12.846  1606  4310 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-09 15:17:12.848  1606  4310 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-09 15:17:12.855   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.859   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.864  4277  5946 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/alarms/Alarm_Buzzer.ogg)
+12-09 15:17:12.865  4277  5946 I MediaProvider: Open with lower FS for /product/media/audio/alarms/Alarm_Buzzer.ogg. Uid: 10157
+12-09 15:17:12.870   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.874   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.879  1275  8577 D NuPlayerDriver: NuPlayerDriver(0xef5808d0) created, clientPid(19833)
+12-09 15:17:12.887   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.890   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.894  1275  8577 I ExtendedNuUtils: printFileName fd(7) -> /product/media/audio/alarms/Alarm_Buzzer.ogg
+12-09 15:17:12.899  1275 19899 D GenericSource: FileSource remote
+12-09 15:17:12.903   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.906   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.911 21032  2150 I MMParserExtractor: Created(0xb4000079db757690)
+12-09 15:17:12.911 21032  2150 E MM_OSAL : FileSource::FileSource
+12-09 15:17:12.911 21032  2150 E MM_OSAL : FileSource::FileSource m_bEveryThingOK 1
+12-09 15:17:12.915 21032 21032 D MediaBufferGroup: creating MemoryDealer
+12-09 15:17:12.920   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.920   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.922 19833 19890 D Ringtone: Successfully created local player
+12-09 15:17:12.923   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.933  1606  2785 W UriGrantsManagerService: No permission grants found for com.google.android.deskclock
+12-09 15:17:12.954   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.967 32340 32362 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.967 32340 32362 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.968 32340 32362 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.968 32340 32362 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.975 32340 32362 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.976 32340 32362 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.976 32340 32362 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.976 32340 32362 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.979 32340  4896 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:12.982 32340  4896 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:12.986   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.989 32340  4896 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.989 32340  4896 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.989   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:12.990 32340  4896 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.990 32340  4896 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.994 32340  4896 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:12.995 32340  4896 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:12.996 32340  4896 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:12.996 32340  4896 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:12.998 32340  4896 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:13.001 32340  4896 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:13.003   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.023   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.026   943   943 D vendor.qti.vibrator: QTI Vibrator reporting capabilities: 3
+12-09 15:17:13.036   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.040   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.042 32340  4896 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:13.042 32340  4896 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:13.043 32340  4896 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:13.044 32340  4896 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:13.047 32340 32362 I FontLog : (REDACTED) Received query %s, URI %s
+12-09 15:17:13.048 32340 32362 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-09 15:17:13.049 32340 32362 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-09 15:17:13.049 32340 32362 I FontLog : (REDACTED) Fetch %s end status %s
+12-09 15:17:13.053   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.056   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.056 32340 32362 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:13.057 19833 19846 I droid.deskcloc: Compiler allocated 4450KB to compile void yp.X()
+12-09 15:17:13.064 32340 32362 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-09 15:17:13.070   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.089   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.096   943   943 D vendor.qti.vibrator: QTI Vibrator reporting capabilities: 3
+12-09 15:17:13.103   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.591   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.595 19635 19801 E msgr.msys: E[ADNSUCTIMHO stats]_MCIStateLogSprocInfoIfTooLong(5457)=>Sproc (functionId = -352365737528873467) took too much time, latency = 1878535416[ns], app_state = 0, enter_app_state = 0, leave_app_state = 0
+12-09 15:17:13.598 19635 19801 E msgr.msys: E[ADNSUCTIMHO stats]_MCIStateLogSprocInfoIfTooLong(5457)=>Sproc (functionId = -723945784291643604) took too much time, latency = 3505560311[ns], app_state = 0, enter_app_state = 0, leave_app_state = 0
+12-09 15:17:13.604   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.941   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:13.981 19833 19849 W MediaPlayer-JNI: MediaPlayer finalized without being released
+12-09 15:17:13.981  1275 17581 D NuPlayerDriver: reset(0xef5808d0) at state 4
+12-09 15:17:13.982  1275 19898 D NuPlayerDriver: notifyResetComplete(0xef5808d0)
+12-09 15:17:13.983 19833 19849 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-09 15:17:13.983 19833 19849 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-09 15:17:14.170 19635 19635 W SoLoader: Loading rewritenativeinterceptor on the main thread
+12-09 15:17:14.198 19635 19635 W SoLoader: Loading tigonmns-jni on the main thread
+12-09 15:17:14.199 19635 19635 W SoLoader: Loading mnscertificateverifier on the main thread
+12-09 15:17:14.199 19635 19635 W SoLoader: Loading tigonmns-jni on the main thread
+12-09 15:17:14.207 19635 19635 W SoLoader: Loading graphservice-jni on the main thread
+12-09 15:17:14.219 19635 19725 W msgr.MDCoreAuthoritativeStoreImpl: Race condition detected when loading auth store info from DB
+12-09 15:17:14.223 19635 19906 W msgr.MDCoreAuthoritativeStoreImpl: Race condition detected when loading auth store info from DB
+12-09 15:17:14.229 19635 19918 E msgr.msys: E[N mns:TigonMNS]onResolverSuccess(504)=>Cache refresh succeeded with system DNS resolver. IP count: 2
+12-09 15:17:14.235 19635 19736 W LogPrintlnFixie: Hook disabled by config
+12-09 15:17:14.277  1606  2778 D ConnectivityService: requestNetwork for uid/pid:11076/19635 NetworkRequest [ TRACK_DEFAULT id=66294, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ]
+12-09 15:17:14.277  1606  2142 D ConnectivityService: NetReassign [66294 : null → 310]
+12-09 15:17:14.277  1606  2135 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=66294, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.277  1606  2135 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=66294, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.278  1606  2188 D Ethernet: got request NetworkRequest [ TRACK_DEFAULT id=66294, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.278  1606  2187 D WIFI_AWARE_FACTORY: got request NetworkRequest [ TRACK_DEFAULT id=66294, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.279  2638  2638 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=66294, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.294 19635 19635 W CombinedTP9: type=1400 audit(0.0:3945363): avc: granted { execute } for path="/data/data/com.facebook.orca/lib-compressed/liborca.so" dev="sda12" ino=3226301 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:14.294 19635 19635 W CombinedTP9: type=1400 audit(0.0:3945364): avc: granted { execute } for path="/data/data/com.facebook.orca/lib-compressed/libthird-party_pffft_pffftAndroid.so" dev="sda12" ino=3238138 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:14.294 19635 19635 W CombinedTP9: type=1400 audit(0.0:3945365): avc: granted { execute } for path="/data/data/com.facebook.orca/lib-compressed/libcvatengines.so" dev="sda12" ino=3139083 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:14.309 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:17:14.309 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:17:14.309 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:17:14.324 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:17:14.336   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:14.423   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:14.480 19635 19736 W msgr.MessengerLacrimaConfig: FbErrorReportingConfig.postStartupInit
+12-09 15:17:14.510 19635 19736 E msgr.MobileConfigInit: MobileConfigDebug: endToEndConfigLevelConsistencyTests
+12-09 15:17:14.518 19635 19733 E msgr.AppState: Returning default for firstRunInfo
+12-09 15:17:14.519 19635 19733 E msgr.AppState: Returning default for firstRunInfo
+12-09 15:17:14.545 19635 19918 E msgr.msys: E[N mns:TigonMNS]onResolverSuccess(504)=>Cache refresh succeeded with system DNS resolver. IP count: 2
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: unable to set dex config
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: java.lang.IllegalStateException: Main DexStore is null
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at X.001.A0Q(:2)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at com.facebook.common.dextricksdi.ColdstartExperimentsController.A00(:208)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at com.facebook.common.dextricksdi.ColdstartExperimentsController.A01(:102)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at X.7M8.A03(:24759)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at X.2Pw.run(:5092)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at X.2SU.call(:246)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at X.51D.A00(:28)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at X.1Fu.call(:6)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at X.1DD.run(:51)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at X.1DG.run(:3)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at X.1DH.run(:17)
+12-09 15:17:14.591 19635 19700 E msgr.ColdstartExperimentsController: 	at java.lang.Thread.run(Thread.java:923)
+12-09 15:17:14.627 19635 19737 W OptimizationRunner: Using cached optimization plans for 2 configurations
+12-09 15:17:14.627 19635 19737 W ExperimentConfigurator: onAppStartFinished completed: 0 configs executed
+12-09 15:17:14.638  1606  2778 D ConnectivityService: requestNetwork for uid/pid:11076/19635 NetworkRequest [ TRACK_DEFAULT id=66295, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ]
+12-09 15:17:14.638  1606  2142 D ConnectivityService: NetReassign [66295 : null → 310]
+12-09 15:17:14.639  1606  2135 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=66295, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.639  1606  2135 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=66295, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.639  1606  2188 D Ethernet: got request NetworkRequest [ TRACK_DEFAULT id=66295, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.639  1606  2187 D WIFI_AWARE_FACTORY: got request NetworkRequest [ TRACK_DEFAULT id=66295, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.640  2638  2638 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=66295, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.647  1606  4310 D ConnectivityService: requestNetwork for uid/pid:11076/19635 NetworkRequest [ TRACK_DEFAULT id=66296, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ]
+12-09 15:17:14.648  1606  2142 D ConnectivityService: NetReassign [66296 : null → 310]
+12-09 15:17:14.649  1606  2187 D WIFI_AWARE_FACTORY: got request NetworkRequest [ TRACK_DEFAULT id=66296, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.649  1606  2188 D Ethernet: got request NetworkRequest [ TRACK_DEFAULT id=66296, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.649  1606  2135 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=66296, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.649  1606  2135 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=66296, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.649  2638  2638 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=66296, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 11076 AdministratorUids: [] RequestorUid: 11076 RequestorPackageName: com.facebook.orca] ] with score 60 and providerId 6
+12-09 15:17:14.661 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.businessintegrity.cloakingdetection.service.CloakingDetectionService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.662 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.browser.lite.BrowserLiteInMainProcessIntentService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.662 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.contacts.service.ContactLocaleChangeService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.662 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.messaging.livelocation.bindings.MessengerLiveLocationBooterService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.662 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.messenger.app.background.msys.MsysBackgroundSyncService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.662 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.messenger.casper.integration.MsgrCasperPrewarmJobService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.662 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.push.fcm.FcmRegistrarFbJobIntentService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.663 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.analytics2.fabric.onefabric.FFAlarmUploadJobService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.663 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.falco.jobscheduler.FFJobService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.663 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.papaya.fb.messenger.MessengerPapayaExecutionJobService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.663 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.googleplay.GooglePlayInstallRefererService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.663 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.messaging.universallinks.receiver.InstallReferrerFetchJobIntentService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.663 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.conditionalworker.ConditionalWorkerService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.664 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.push.fbpushdata.common.FbPushDataHandlerService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.664 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.voltron.download.scheduledinstaller.OxygenScheduledInstallerJobService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.664 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.google.android.gms.analytics.AnalyticsJobService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.664 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.oxygen.preloads.sdk.firstparty.managedappcache.IsManagedAppCacheJobService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.664 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.messaging.notify.client.MessagesNotificationService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.664 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.messaging.prefs.notifications.NotificationPrefsSyncService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.665 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.push.adm.ADMService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.665 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.push.adm.ADMBroadcastReceiverJobBase is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.665 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.push.adm.ADMJobIntentService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.665 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.push.negativefeedback.PushNegativeFeedbackFbJobIntentService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.665 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.push.registration.RegistrarHelperService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.666 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.push.mqtt.service.MqttPushHelperService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.666 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service androidx.work.impl.background.systemjob.SystemJobService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.666 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.reportaproblem.base.bugreport.BugReportUploadService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.666 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.appcomponentmanager.AppComponentManagerService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.666 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.fbservice.service.BlueServiceJobIntentService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.667 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.delayedworker.DelayedWorkerService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.667 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.analytics2.logger.service.LollipopUploadSafeService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.667 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.analytics2.logger.legacy.uploader.LollipopUploadService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.667 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.facebook.analytics2.logger.legacy.uploader.Analytics2UploadService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.667 19635 19908 W msgr.ServiceInfoParser: X.4WZ: Service com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService is missing meta key com.facebook.common.jobscheduler.compat.jobIds
+12-09 15:17:14.676 19635 19741 W msgr.HeadersDataCache: [AI] Failed to get optional string for key: useForLoginKey
+12-09 15:17:14.676 19635 19741 W msgr.HeadersDataCache: [AI] Failed to get optional string for key: useForFOSKey
+12-09 15:17:14.676 19635 19741 W msgr.HeadersDataCache: [AI] Failed to get optional string for key: headwindStorageKey
+12-09 15:17:14.676 19635 19741 W msgr.HeadersDataCache: [AI] Failed to get optional string for key: transparencyDesign
+12-09 15:17:14.676 19635 19741 W msgr.HeadersJSONUtils: [AI] Failed to get nullable string from JSON
+12-09 15:17:14.677 19635 19741 W msgr.HeadersDataCache: [AI] Failed to deserialize client header params
+12-09 15:17:14.679  1606  1827 W BroadcastQueue: Permission Denial: broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from null (pid=-1, uid=-1) requires com.facebook.permission.prod.FB_APP_COMMUNICATION due to registered receiver BroadcastFilter{856ef1c 11076/u0 ReceiverList{77eb08f 19635 com.facebook.orca/11076/u0 remote:6dd93ee}}
+12-09 15:17:14.766 19635 19714 D CompatibilityChangeReporter: Compat change id reported: 150935354; UID 11076; state: ENABLED
+12-09 15:17:14.774 19635 19635 W CombinedTP12: type=1400 audit(0.0:3945366): avc: granted { execute } for path="/data/data/com.facebook.orca/lib-compressed/libcore.so" dev="sda12" ino=3234485 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:14.903   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.037   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 9 lines
+12-09 15:17:15.053   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.056  1606  4310 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:17:15.056  1606  4310 D CompatibilityInfo: applicationDensity - 303
+12-09 15:17:15.057  1606  4310 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:17:15.059 19635 19635 W msgr.AppComponentFactory: Instantiating Service
+12-09 15:17:15.070   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.086   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.087 19635 19906 E msgr.AppState: Returning default for firstRunInfo
+12-09 15:17:15.103   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.113 19635 19741 W msgr.FbDownloaderModule: Using GooglePlayDownloader
+12-09 15:17:15.120   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.130 19635 19741 E msgr.ActionQueryTaskListener: 0 onTaskStart FOREGROUND modules: [executorch] actions: [LOAD=[executorch],COMPLETE_SUCCESS=[executorch]]
+12-09 15:17:15.131 19635 19906 E msgr.ActionQueryTaskListener: 0 onLoadBatchStart FOREGROUND modules: [executorch] actions: [LOAD=[executorch],COMPLETE_SUCCESS=[executorch]]
+12-09 15:17:15.136   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.137 19635 19906 W msgr.FbVoltronModuleLoader: loadSplitWithRetry: main split=executorch
+12-09 15:17:15.137 19635 19906 W SoLoader: Registering application split executorch split_executorch.apk
+12-09 15:17:15.138  1606  2778 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:17:15.139  1606  2778 D CompatibilityInfo: applicationDensity - 303
+12-09 15:17:15.139  1606  2778 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:17:15.140 19635 19906 W SoLoader: Prepending SoSource executorch-asset-libs: SuperpackSoSource[root = /data/data/com.facebook.orca/modules/executorch_eb636d38a1da8ccb38b40d679aa7a3eab33168b60a02c389928e267ed6952426/lib-compressed/arm64-v8a/1127916453/asset-libs flags = 1 split = dynamic split:executorch compressedPath = assets/executorch/libs.spo identity = executorch]
+12-09 15:17:15.140 19635 19635 W msgr.AppComponentFactory: Instantiating Service
+12-09 15:17:15.149 19635 19906 W msgr.FbVoltronModuleLoader: Split loaded: executorch
+12-09 15:17:15.149 19635 19906 E msgr.ActionQueryTaskListener: 0 onLoadBatchComplete exception: null FOREGROUND modules: [executorch] actions: [LOAD=[executorch],COMPLETE_SUCCESS=[executorch]]
+12-09 15:17:15.151 19635 19737 E msgr.ActionQueryTaskListener: 0 onTaskComplete [true,false,] FOREGROUND modules: [executorch] actions: [LOAD=[executorch],COMPLETE_SUCCESS=[executorch]]
+12-09 15:17:15.153 19635 19741 W SoLoader[NativeDeps]: Couldn't find libdynamic_executorch.so in native deps file
+12-09 15:17:15.153 19635 19741 W SoLoader[NativeDeps]: Falling back to custom ELF parsing when loading libdynamic_executorch.so, this can be slow
+12-09 15:17:15.153   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.155 19635 19937 E msgr.BackgroundLocationManager: LOCATION_DISABLED
+12-09 15:17:15.164 19635 19635 W CombinedTP12: type=1400 audit(0.0:3945367): avc: granted { execute } for path="/data/data/com.facebook.orca/modules/executorch_eb636d38a1da8ccb38b40d679aa7a3eab33168b60a02c389928e267ed6952426/lib-compressed/arm64-v8a/1127916453/asset-libs/libxplat_executorch_runtime_kernel_operator_registryAndroid.so" dev="sda12" ino=3260770 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:15.165 19635 19741 W SoLoader[NativeDeps]: Couldn't find libxplat_executorch_runtime_kernel_operator_registryAndroid.so in native deps file
+12-09 15:17:15.166 19635 19741 W SoLoader[NativeDeps]: Falling back to custom ELF parsing when loading libxplat_executorch_runtime_kernel_operator_registryAndroid.so, this can be slow
+12-09 15:17:15.170   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.189 19635 19701 W msgr.InitStatus: Not blocking Provider (77878532)
+12-09 15:17:15.190 19635 19701 W msgr.InitStatus: Not blocking Provider (77878532)
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: Writing exception to parcel
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: java.lang.IllegalArgumentException: Unsupported MIME type audio/m4a
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: 	at com.android.providers.media.MediaProvider.ensureFileColumns(MediaProvider.java:4818)
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: 	at com.android.providers.media.MediaProvider.ensureUniqueFileColumns(MediaProvider.java:4635)
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:5455)
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:5986)
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:5744)
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: 	at android.content.ContentProvider$Transport.insert(ContentProvider.java:337)
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:167)
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: 	at android.os.Binder.execTransactInternal(Binder.java:1159)
+12-09 15:17:15.227  4277  4309 E DatabaseUtils: 	at android.os.Binder.execTransact(Binder.java:1123)
+12-09 15:17:15.228 19635 19737 W msgr.ReqContexts: fail() skipped
+12-09 15:17:15.245 19635 19737 W msgr.lacrima: Cannot find registered detector
+12-09 15:17:15.256   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:15.314 19635 19655 W System  : A resource failed to call close. 
+12-09 15:17:15.315 19635 19655 W System  : A resource failed to call close. 
+12-09 15:17:15.524 19635 19635 W CombinedTP12: type=1400 audit(0.0:3945372): avc: granted { execute } for path="/data/data/com.facebook.orca/modules/executorch_eb636d38a1da8ccb38b40d679aa7a3eab33168b60a02c389928e267ed6952426/lib-compressed/arm64-v8a/1127916453/asset-libs/libdynamic_executorch.so" dev="sda12" ino=3194222 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:15.537 19635 19741 E libc    : Access denied finding property "ro.hardware.chipname"
+12-09 15:17:15.540 19635 19700 W ModelLoader.cpp: Require to load PyTorch voltron module
+12-09 15:17:15.540 19635 19905 W ModelLoader.cpp: Require to load PyTorch voltron module
+12-09 15:17:15.544 19635 19635 W CombinedTP12: type=1400 audit(0.0:3945373): avc: granted { execute } for path="/data/data/com.facebook.orca/lib-compressed/libliteinferenceenginemodelregistryjni.so" dev="sda12" ino=3216551 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:15.544 19635 19635 W CombinedTP12: type=1400 audit(0.0:3945374): avc: granted { execute } for path="/data/data/com.facebook.orca/lib-compressed/libliteinferenceenginemodelmanagerjni.so" dev="sda12" ino=3213945 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:15.572 19635 19905 W ModelLoader.cpp: Require to load PyTorch voltron module
+12-09 15:17:15.572 19635 19700 W ModelLoader.cpp: Require to load PyTorch voltron module
+12-09 15:17:15.574 19635 19635 W CombinedTP2: type=1400 audit(0.0:3945375): avc: granted { execute } for path="/data/data/com.facebook.orca/lib-compressed/libcore.so" dev="sda12" ino=3234485 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:15.574 19635 19635 W CombinedTP2: type=1400 audit(0.0:3945376): avc: granted { execute } for path="/data/data/com.facebook.orca/lib-compressed/libcore.so" dev="sda12" ino=3234485 scontext=u:r:untrusted_app:s0:c52,c260,c512,c768 tcontext=u:object_r:app_data_file:s0:c52,c260,c512,c768 tclass=file app=com.facebook.orca
+12-09 15:17:15.577 19635 19905 W ModelLoader.cpp: Require to load PyTorch voltron module
+12-09 15:17:15.580 19635 19700 W ModelLoader.cpp: Require to load PyTorch voltron module
+12-09 15:17:15.582 19635 19905 W ModelLoader.cpp: Require to load PyTorch voltron module
+12-09 15:17:15.585 19635 19700 W ModelLoader.cpp: Require to load PyTorch voltron module
+12-09 15:17:15.586 19635 19908 W msgr.SyncInitializer: Start regular sync initialization
+12-09 15:17:15.594 19833 19896 V ClearcutMetricXmitter: Transmission is done.
+12-09 15:17:15.594 19635 19905 E msgr.ActionQueryTaskListener: 1 onTaskStart FOREGROUND modules: [executorch] actions: [COMPLETE_SUCCESS=[executorch]]
+12-09 15:17:15.600 19635 19700 E msgr.ActionQueryTaskListener: 1 onTaskComplete [true,false,] FOREGROUND modules: [executorch] actions: [COMPLETE_SUCCESS=[executorch]]
+12-09 15:17:15.610  1606  2778 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:17:15.610  1606  2778 D CompatibilityInfo: applicationDensity - 303
+12-09 15:17:15.610  1606  2778 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:17:15.612 19635 19635 W msgr.AppComponentFactory: Instantiating Service
+12-09 15:17:15.631 19635 19736 W Profilo/TraceControl: Loom client config id: 649397137240438743
+12-09 15:17:15.632 19635 19651 I m.facebook.orc: Method exceeds compiler instruction limit: 23424 in long X.1EV.A02(long)
+12-09 15:17:15.642 19635 19651 I m.facebook.orc: Method exceeds compiler instruction limit: 28394 in void X.7M8.A03(int)
+12-09 15:17:15.680 19635 19947 W VideoCapabilities: Unrecognized profile/level 0/3 for video/mpeg2
+12-09 15:17:15.681 19635 19947 W VideoCapabilities: Unrecognized profile/level 0/3 for video/mpeg2
+12-09 15:17:15.846  1606  2778 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-09 15:17:15.847  1606  2778 I chatty  : uid=1000(system) Binder:1606_A identical 2 lines
+12-09 15:17:15.859  1606  2778 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-09 15:17:18.419 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:17:18.419 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:17:18.419 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:17:18.422 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:17:18.437   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:18.442   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:17:18.525   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:17:18.947 31927  1063 V ClearcutMetricXmitter: Transmission is done.
+12-09 15:17:19.514  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:17:21.795  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:17:21.799 19959 19961 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4

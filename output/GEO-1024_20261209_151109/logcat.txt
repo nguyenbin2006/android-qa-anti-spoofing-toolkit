@@ -1,0 +1,640 @@
+--------- beginning of main
+12-09 15:14:05.184 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:05.184 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:05.190 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:05.203   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:05.208   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:14:05.290   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:06.614 32340 32340 W PerfettoTrace: type=1400 audit(0.0:3945296): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=18257 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+--------- beginning of system
+12-09 15:14:07.566  1606  1815 E Watchdog: !@Sync 38070 [1142925988] FD count : 506
+12-09 15:14:07.755 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:09.298 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:09.298 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:09.298 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:09.308 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:09.320   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:09.324   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:14:09.407   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:09.532 32340 19402 I NetworkScheduler: (REDACTED) Error inserting %s
+12-09 15:14:10.772 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:12.137  1606  1809 I GnssLocationProvider: GNSS HAL Requesting location updates from network provider for 10000 millis.
+12-09 15:14:13.409 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:13.409 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:13.409 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:13.423 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:13.437   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:13.441   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:14:13.524   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:16.234 32340 32340 W ThreadPoolForeg: type=1400 audit(0.0:3945297): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=18257 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-09 15:14:16.801  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:17.521 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:17.521 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:17.521 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:17.530 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:17.537   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:17.541   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:14:17.624   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:19.023 17799 18113 W OneFabricEventHandler: Event tnts_client_app_net_session_id has no session descriptor; using the current session (64 further occurrences suppressed in the last 60000 ms)
+12-09 15:14:19.042  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:20.489  1606  1827 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:20.489  1606  1827 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:20.489  1606  1827 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:20.491  1606  4311 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:20.492  1606  4311 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:20.492  1606  4311 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:20.526  1606  4311 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:20.527  1606  4311 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:20.527  1606  4311 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:20.530 32340 19404 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-09 15:14:20.530 32340 19411 I WalletGcmTaskService: Running GcmTask w/ tag INSTANTBUY_SYNC_GCM_TASK_STEP_3
+12-09 15:14:20.532 32340 32340 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-09 15:14:20.559 32340 32407 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.payse.service.BIND
+12-09 15:14:20.561 32340 32340 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.payse.service.BIND pkg=com.google.android.gms }
+12-09 15:14:20.561 32340 32340 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.payse.service.BIND pkg=com.google.android.gms }
+12-09 15:14:20.561 32340 32340 I BndSvcConfigHelper: No bound-service is registered for action: com.google.android.gms.payse.service.BIND
+12-09 15:14:20.561 32340 32340 I BoundBrokerSvc: Bound service not available for: Intent { act=com.google.android.gms.payse.service.BIND pkg=com.google.android.gms }
+12-09 15:14:20.561 32340 32340 I GmsApiChimeraSvc: Handling missing api service for: com.google.android.gms.payse.service.BIND
+12-09 15:14:20.564 32340 32407 I GmsApiChimeraSvc: Using MissingApiServiceBroker for com.google.android.gms.payse.service.BIND due to missing BoundService implementation
+12-09 15:14:20.581 32340 32340 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.fido.fido2.regular.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-09 15:14:20.581 32340 32340 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.fido.fido2.regular.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-09 15:14:20.589 32340 32340 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ocr.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-09 15:14:20.589 32340 32340 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ocr.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-09 15:14:20.594 32340 32340 W highpool[226]: type=1400 audit(0.0:3945298): avc: denied { read } for name="u:object_r:vendor_persist_camera_prop:s0" dev="tmpfs" ino=1328 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:vendor_persist_camera_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-09 15:14:20.594 32340 32340 W highpool[226]: type=1400 audit(0.0:3945299): avc: denied { read } for name="u:object_r:vendor_persist_camera_prop:s0" dev="tmpfs" ino=1328 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:vendor_persist_camera_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-09 15:14:20.600 32340 19418 E libc    : Access denied finding property "vendor.camera.aux.packagelist"
+12-09 15:14:20.601  1242 24613 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10148 pid=32340
+12-09 15:14:20.602 32340 32340 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-09 15:14:20.602 32340 19418 E libc    : Access denied finding property "vendor.camera.aux.packagelist"
+12-09 15:14:20.603  1242 24613 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10148 pid=32340
+12-09 15:14:20.604  1242  4347 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10148 pid=32340
+12-09 15:14:20.605  1242  4347 I chatty  : uid=1047(cameraserver) Binder:1242_5 identical 1 line
+12-09 15:14:20.605  1242  4347 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10148 pid=32340
+12-09 15:14:20.612 32340 32340 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-09 15:14:20.613  1606  2619 D BiometricService: canAuthenticate: User=0, Caller=0, Authenticators=255
+12-09 15:14:20.613  1606  2619 V FingerprintService: mDaemon was null, reconnect to fingerprint
+12-09 15:14:20.615  1606  2619 I android_os_HwBinder: HwBinder: Starting thread pool for getting: android.hardware.biometrics.fingerprint@2.1::IBiometricsFingerprint/default
+12-09 15:14:20.617  1606  2619 W FingerprintService: Failed to open Fingerprint HAL!
+12-09 15:14:20.617  1606  2619 D BiometricService: Package: com.google.android.gms Authenticator ID: 0 Modality: 2 Reported Modality: 2 Status: 5
+12-09 15:14:20.617  1606  2619 D AuthService: canAuthenticate, userId: 0, callingUserId: 0, authenticators: 255, result: 1
+12-09 15:14:20.617  1606  2719 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:20.618  1606  2719 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:20.618  1606  2719 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:20.619 32340 32340 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-09 15:14:20.619 32340 32340 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-09 15:14:20.626  1606  2619 D CompatibilityChangeReporter: Compat change id reported: 124107808; UID 10148; state: ENABLED
+12-09 15:14:20.627 32340 17358 V NFC     : this device does not have NFC support
+12-09 15:14:20.627  2638  3327 D TelephonyProvider: Using old permission behavior for telephony provider compat
+12-09 15:14:20.634  2638  3327 D TelephonyProvider: Using old permission behavior for telephony provider compat
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: Writing exception to parcel
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: java.lang.SecurityException: No permission to access APN settings
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: 	at com.android.providers.telephony.TelephonyProvider.checkPermission(TelephonyProvider.java:3975)
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: 	at com.android.providers.telephony.TelephonyProvider.checkPermissionCompat(TelephonyProvider.java:3992)
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: 	at com.android.providers.telephony.TelephonyProvider.query(TelephonyProvider.java:2949)
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: 	at android.content.ContentProvider.query(ContentProvider.java:1385)
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: 	at android.content.ContentProvider.query(ContentProvider.java:1481)
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:279)
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:106)
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: 	at android.os.Binder.execTransactInternal(Binder.java:1159)
+12-09 15:14:20.641  2638  3327 E DatabaseUtils: 	at android.os.Binder.execTransact(Binder.java:1123)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: Could not get APN: 
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: java.lang.SecurityException: No permission to access APN settings
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2373)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at android.os.Parcel.createException(Parcel.java:2357)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at android.os.Parcel.readException(Parcel.java:2340)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:190)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:142)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at android.content.ContentProviderProxy.query(ContentProviderNative.java:472)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at android.content.ContentResolver.query(ContentResolver.java:1185)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at android.content.ContentResolver.query(ContentResolver.java:1116)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at android.content.ContentResolver.query(ContentResolver.java:1072)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at gsnz.c(:com.google.android.gms@264633022@26.46.33 (150400-1025939565):114)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at gpun.c(:com.google.android.gms@264633022@26.46.33 (150400-1025939565):567)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at gptb.invokeSuspend(:com.google.android.gms@264633022@26.46.33 (150400-1025939565):39)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at iqfh.resumeWith(:com.google.android.gms@264633022@26.46.33 (150400-1025939565):11)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at iqrd.run(:com.google.android.gms@264633022@26.46.33 (150400-1025939565):112)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at bphs.d(:com.google.android.gms@264633022@26.46.33 (150400-1025939565):50)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at bphs.c(:com.google.android.gms@264633022@26.46.33 (150400-1025939565):5)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at bphs.run(:com.google.android.gms@264633022@26.46.33 (150400-1025939565):32)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at bpnu.run(:com.google.android.gms@264633022@26.46.33 (150400-1025939565):8)
+12-09 15:14:20.641 32340 19416 E RequestContextBuilder: 	at java.lang.Thread.run(Thread.java:923)
+12-09 15:14:20.651  1606  2619 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:20.651  1606  2619 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:20.651  1606  2619 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:21.281  1606  4328 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:21.281  1606  4328 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:21.281  1606  4328 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:21.287 32340 19411 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-09 15:14:21.324  1606  2619 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:21.324  1606  2619 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:21.324  1606  2619 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:21.327 32340 19420 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-09 15:14:21.328 32340 19404 I TelephonySpamChimeraSer: Running Telephony Spam Chimera Service [CONTEXT service_id=150 ]
+12-09 15:14:21.331 32340 19404 I TelephonySpamChimeraSer: Cleaning SIP Header local table of old entries [CONTEXT service_id=150 ]
+12-09 15:14:21.334 32340 19404 I SpamListSync: Call spam module disabled. Skipping cleaning cache sip header table. [CONTEXT service_id=150 ]
+12-09 15:14:21.334 32340 19404 I TelephonySpamChimeraSer: Syncing Call Spam List [CONTEXT service_id=150 ]
+12-09 15:14:21.334 32340 19404 I SpamListSync: (REDACTED) SpamListSyncChimeraService.syncSpamList called with tag: %s, extras: %s
+12-09 15:14:21.334 32340 19404 I SpamListSync: Call spam module disabled. Skipping spam list syncing. [CONTEXT service_id=150 ]
+12-09 15:14:21.337 32340 19411 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-09 15:14:21.648 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:21.648 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:21.648 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:21.656 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:21.671   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:21.675   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:14:21.757   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:22.140  1606  1809 I GnssLocationProvider: GNSS HAL Requesting location updates from network provider for 10000 millis.
+12-09 15:14:22.826  2638  3327 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:25.175 18085 18085 W bkqq    : Already started: bkqq@6acbc5f
+12-09 15:14:25.330  1606  2116 I InputReader: Input event: device=4 type=0x0001 code=0x014a value=0x00000001 when=1142943752922000
+12-09 15:14:25.330  1606  2116 I InputReader: Touch event's action is 0x0 (deviceType=0) [pCnt=1, s=0.8697 ] when=1142943752922000
+12-09 15:14:25.332  1606  2115 I InputDispatcher: Delivering touch to (242ee5f NavigationBar0 (server)):  action: 0x4, 
+12-09 15:14:25.332  1606  2115 I InputDispatcher: Delivering touch to (6e23e11 com.vinsmart.launcher/com.android.searchlauncher.SearchLauncher (server)):  action: 0x0, 
+12-09 15:14:25.332  1606  2115 I InputDispatcher: Delivering touch to (77e06a8 com.android.systemui.ImageWallpaper (server)):  action: 0x0, 
+12-09 15:14:25.410 12447 12447 D VsmNormalQuickQSHeader: perfHint - VENDOR_HINT_ANIM_BOOST
+12-09 15:14:25.413  2638  3327 D TelephonyProvider: Using old permission behavior for telephony provider compat
+12-09 15:14:25.417 12447 12447 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-09 15:14:25.437  1606  4328 I InputDispatcher: Focus left window: Window{6e23e11 u0 com.vinsmart.launcher/com.android.searchlauncher.SearchLauncher} in display 0
+12-09 15:14:25.442 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:25.454  1606 10820 I InputDispatcher: Focus entered window: Window{733a112 u0 NotificationShade} in display 0
+12-09 15:14:25.455  1606  2115 I InputDispatcher: Delivering touch to (6e23e11 com.vinsmart.launcher/com.android.searchlauncher.SearchLauncher (server)):  action: 0x3, 
+12-09 15:14:25.455  1606  2115 I InputDispatcher: Delivering touch to (733a112 NotificationShade (server)):  action: 0x0, 
+12-09 15:14:25.455   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.459   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.463  2638  3327 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:25.464  2638  2932 D TelephonyProvider: Using old permission behavior for telephony provider compat
+12-09 15:14:25.471   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.475   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.486 12447 12447 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-09 15:14:25.487  1606 10820 I InputDispatcher: Focus left window: Window{733a112 u0 NotificationShade} in display 0
+12-09 15:14:25.487  1606 10820 I InputDispatcher: Focus entered window: Window{6e23e11 u0 com.vinsmart.launcher/com.android.searchlauncher.SearchLauncher} in display 0
+12-09 15:14:25.488   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.491   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.494  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:25.504  1606  4328 I InputDispatcher: Focus left window: Window{6e23e11 u0 com.vinsmart.launcher/com.android.searchlauncher.SearchLauncher} in display 0
+12-09 15:14:25.504  1606  4328 I InputDispatcher: Focus entered window: Window{733a112 u0 NotificationShade} in display 0
+12-09 15:14:25.513  1606  2116 I InputReader: Input event: device=4 type=0x0001 code=0x014a value=0x00000000 when=1142943935466000
+12-09 15:14:25.513  1606  2116 I InputReader: Touch event's action is 0x1 (deviceType=0) [pCnt=1, s=] when=1142943935466000
+12-09 15:14:25.513  1606  2115 I InputDispatcher: Delivering touch to (77e06a8 com.android.systemui.ImageWallpaper (server)):  action: 0x1, 
+12-09 15:14:25.513  1606  2115 I InputDispatcher: Delivering touch to (733a112 NotificationShade (server)):  action: 0x1, 
+12-09 15:14:25.521   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.555   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 5 lines
+12-09 15:14:25.560   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.567 32340 32340 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.payse.service.BIND pkg=com.google.android.gms }
+12-09 15:14:25.571   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.737   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 20 lines
+12-09 15:14:25.741   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.752 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:25.752 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:25.753 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:25.754   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.759   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.760  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:25.771   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.776   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:25.778 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:25.788   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:26.043   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 15 lines
+12-09 15:14:26.141   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:28.001  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:29.875 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:29.875 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:29.875 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:29.879 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:29.888   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:29.913   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 3 lines
+12-09 15:14:30.007   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:31.889 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:31.904   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:31.930   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 3 lines
+12-09 15:14:32.024   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:32.142  1606  1809 I GnssLocationProvider: GNSS HAL Requesting location updates from network provider for 10000 millis.
+12-09 15:14:33.983 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:33.983 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:33.983 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:33.989 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:34.004   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:34.029   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 3 lines
+12-09 15:14:34.125   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:34.913 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:34.922   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:34.939   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 2 lines
+12-09 15:14:34.947   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:34.971 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:34.971 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:34.971 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:34.991 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:35.003   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:35.024   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 3 lines
+12-09 15:14:35.108   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:35.548 32340 32340 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-09 15:14:35.598 32340 32340 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.fido.fido2.regular.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-09 15:14:35.602 32340 32340 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-09 15:14:35.615 32340 32340 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-09 15:14:35.617 32340 32340 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-09 15:14:35.630 32340 32340 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-09 15:14:36.614 32340 32340 W PerfettoTrace: type=1400 audit(0.0:3945300): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=18257 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-09 15:14:36.961  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:37.567  1606  1815 E Watchdog: !@Sync 38071 [1142955989] FD count : 506
+12-09 15:14:37.926 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:37.937   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:37.963   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 3 lines
+12-09 15:14:38.057   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:38.091 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:38.091 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:38.091 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:38.106 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:38.120   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:38.137   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 2 lines
+12-09 15:14:38.142   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:38.168 25656 25656 W Choreographer: Frame time is 0.056563 ms in the future!  Check that graphics HAL is generating vsync timestamps using the correct timebase.
+12-09 15:14:38.242   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:40.862  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:40.940 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:40.953   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:40.978   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 3 lines
+12-09 15:14:41.075   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:42.143  1606  1809 I GnssLocationProvider: GNSS HAL Requesting location updates from network provider for 10000 millis.
+12-09 15:14:42.201 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:42.201 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:42.201 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:42.206 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:42.221   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:42.247   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 3 lines
+12-09 15:14:42.341   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:42.764 17799 18226 W DirectPushNotificationHandler: Reached stellaPluginStatic
+12-09 15:14:42.765 17799 18226 W DirectStellaPluginImpl: Handling notification
+12-09 15:14:42.765 17799 18226 W DirectStellaPluginImpl: direct notification importance is 4
+12-09 15:14:42.766 32340 19411 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2997522955]
+12-09 15:14:42.766 17799 18166 E OpenMessageNotificationE2ELogger: Open messaging: flow inactive when logging event notif_enqueued_for_display
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: Failed getting package info
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: android.content.pm.PackageManager$NameNotFoundException: com.facebook.stella
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:212)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:184)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.05ig.A00(:99)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.05ig.A01(:20)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.05fc.A0B(:140)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.05al.A00(:169)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.02X8.A00(:69)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.05fc.A0G(:45)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.05al.A09(:1396)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.0LkJ.FV2(:1154)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.05K7.A01(:286)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.05K7.A03(:351)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.05Bh.FV1(:116)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at com.instagram.direct.realtime.iris.delegate.IrisSyncMessageObserverCoordinator$onDirectMessageUpserted$1.invokeSuspend(:15)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at com.instagram.direct.realtime.iris.delegate.IrisSyncMessageObserverCoordinator$onDirectMessageUpserted$1.invoke(:10)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.util.MDCoreSerialExecutorV1$enqueue$job$1.invokeSuspend(:35)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01GL.resumeWith(:15)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01Ht.run(:197)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.03ac.execute(:0)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01sr.A06(:6)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.02al.A00(:47)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.02ai.A01(:6)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.08gh.A0F(:2)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01IF.A00(:24)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01IF.EmU(:20)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.08JB.invokeSuspend(:422)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01GL.resumeWith(:15)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01Ht.run(:197)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.03ac.execute(:0)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01sr.A06(:6)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.02cb.A01(:191)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.02cb.AhJ(:2)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.03an.A0F(:147)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.03an.A00(:227)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.03an.Hwg(:104)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.util.MDCoreSerialExecutorV1.enqueue(:71)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.045d.FV1(:22)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.04Vu.Gsk(:733)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.06jb.A04(:86)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.043j.A01(:43)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.043j.CnY(:210)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.orchestrator.MDCoreDeltaProcessor.A01(:601)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.orchestrator.MDCoreDeltaProcessor.A08(:423)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.orchestrator.MDCoreDeltaHandlingOrchestrator$createDeltaRoutingResultAndEnqueueOnCoordinatorPerThread$5.invokeSuspend(:232)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.orchestrator.MDCoreDeltaHandlingOrchestrator$createDeltaRoutingResultAndEnqueueOnCoordinatorPerThread$5.invoke(:10)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.08Gw.invokeSuspend(:524)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.08Gw.invoke(:27)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.util.MDCoreSerialExecutorV1$enqueue$job$1.invokeSuspend(:35)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01GL.resumeWith(:15)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01Ht.run(:197)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.01sh.A01(:0)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: 	at X.03iu.run(:100)
+12-09 15:14:42.772 17799 18226 E StellaIntentHelper: Failed getting package info
+12-09 15:14:42.772 17799 18226 W DirectStellaPluginImpl: Meets min version: false || min version bypass: false
+12-09 15:14:42.781 32340 19411 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2997522970]
+12-09 15:14:42.784 32340 19494 W ChimeraUtils: Module com.google.android.gms.gcm missing resource null(0)
+12-09 15:14:42.792 32340 19494 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 2996862981]
+12-09 15:14:42.802  1606  1827 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:42.802  1606  1827 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:42.802  1606  1827 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:42.810  1606  4311 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:42.810  1606  4311 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:42.810  1606  4311 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:42.826 17799 17799 E SlowAppComponent: 0ms: FirebaseInstanceIdReceiver instantiating…
+12-09 15:14:42.826 17799 17799 E SlowAppComponent: 8ms: FcmListenerService instantiating…
+12-09 15:14:42.826 17799 17799 E SlowAppComponent: Main thread was blocked for 21ms in the background starting with FirebaseInstanceIdReceiver
+12-09 15:14:42.838  1606  1606 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:42.838  1606  1606 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:42.838  1606  1606 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:42.842  1606 10820 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:42.842  1606 10820 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:42.842  1606 10820 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:42.864 17799 17799 W Firebase-FcmLis: type=1400 audit(0.0:3945301): avc: granted { execute } for path="/data/data/com.instagram.android/lib-compressed/libcoremerged.so" dev="sda12" ino=3228603 scontext=u:r:untrusted_app:s0:c102,c262,c512,c768 tcontext=u:object_r:app_data_file:s0:c102,c262,c512,c768 tclass=file app=com.instagram.android
+12-09 15:14:42.911 17799 18166 W FrscLanguagePack: FRSC English string not found for ID #0x7f13009b
+12-09 15:14:42.912 17799 19499 W soft_error.cpp: [pando::graphql::PandoGraphQLRequestHybrid::assertValid] : Using a PandoGraphQLRequest after it has been consumed. Query name is AckPushIrisCursorMutation
+12-09 15:14:42.956  1606  1621 I system_server: Background young concurrent copying GC freed 424766(15MB) AllocSpace objects, 14(1728KB) LOS objects, 18% free, 70MB/87MB, paused 222us total 122.301ms
+12-09 15:14:42.959  1606  1622 W JHwRemoteBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.biometrics.fingerprint.FingerprintService
+12-09 15:14:42.960 17799 19499 E OpenMessageNotificationE2ELogger: Open messaging: flow inactive when rendering for 6622ec3949051Hc1ba19c00H0H29
+12-09 15:14:42.969  1606  1622 W JHwRemoteBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.biometrics.fingerprint.FingerprintService
+12-09 15:14:42.969  1606  1622 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-09 15:14:42.978  1606  1623 W System  : A resource failed to call release. 
+12-09 15:14:42.979  1606  1623 I chatty  : uid=1000(system) FinalizerDaemon identical 6 lines
+12-09 15:14:42.979  1606  1623 W System  : A resource failed to call release. 
+12-09 15:14:42.992   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:43.005  2722  6777 D androidtc: Initializing SystemTextClassifier, type = System
+12-09 15:14:43.012 17799 18166 E OpenMessageNotificationE2ELogger: Open messaging: flow inactive when rendering for 340282366841710301244276178882170795706_33145185090779845506921441607548928_41_51140412729
+12-09 15:14:43.200  1606  1606 D NotificationService: 0|com.instagram.android|64278|direct|52003183616;thread_id:340282366841710301244276178882170795706|11638: granting content://settings/system/notification_sound
+12-09 15:14:43.200  1606  1606 I chatty  : uid=1000 system_server identical 2 lines
+12-09 15:14:43.200  1606  1606 D NotificationService: 0|com.instagram.android|64278|direct|52003183616;thread_id:340282366841710301244276178882170795706|11638: granting content://settings/system/notification_sound
+12-09 15:14:43.201  1606  1606 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-09 15:14:43.231 12447 12447 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.instagram.android|64278|direct|52003183616;thread_id:340282366841710301244276178882170795706|11638
+12-09 15:14:43.232 12447 12447 W NotifBindPipeline: Row is not set so pipeline will not run. notif = 0|com.instagram.android|64278|direct|52003183616;thread_id:340282366841710301244276178882170795706|11638
+12-09 15:14:43.238   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:43.308   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 9 lines
+12-09 15:14:43.320   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:43.323 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{4fa8b83 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:43.323 12447 12447 W View    : requestLayout() improperly called by com.android.internal.widget.RemeasuringLinearLayout{f818100 V.E...... ......ID 0,0-542,122 #10203b0 android:id/notification_action_list_margin_target} during layout: running second layout pass
+12-09 15:14:43.323 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{5721d39 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:43.325   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:43.670   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 68 lines
+12-09 15:14:43.675   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:43.680  2638  2932 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:43.687   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:43.691   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:43.701   943   943 D vendor.qti.vibrator: QTI Vibrator off
+12-09 15:14:43.704   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:43.992   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 35 lines
+12-09 15:14:44.075   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:45.739  1606  2116 I InputReader: Input event: device=4 type=0x0001 code=0x014a value=0x00000001 when=1142964161514000
+12-09 15:14:45.739  1606  2116 I InputReader: Touch event's action is 0x0 (deviceType=0) [pCnt=1, s=0.8698 ] when=1142964161514000
+12-09 15:14:45.740  1606  2115 I InputDispatcher: Delivering touch to (242ee5f NavigationBar0 (server)):  action: 0x4, 
+12-09 15:14:45.740  1606  2115 I InputDispatcher: Delivering touch to (733a112 NotificationShade (server)):  action: 0x0, 
+12-09 15:14:45.771   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:45.804   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 2 lines
+12-09 15:14:45.808   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:45.813  1606  2116 I InputReader: Input event: device=4 type=0x0001 code=0x014a value=0x00000000 when=1142964235726000
+12-09 15:14:45.813  1606  2116 I InputReader: Touch event's action is 0x1 (deviceType=0) [pCnt=1, s=] when=1142964235726000
+12-09 15:14:45.814  1606  2115 I InputDispatcher: Delivering touch to (733a112 NotificationShade (server)):  action: 0x1, 
+12-09 15:14:45.821   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:45.908   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 11 lines
+12-09 15:14:45.920   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:45.921  2638  3327 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:45.925   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:46.024   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 12 lines
+12-09 15:14:46.108   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:46.244 32340 32340 W ThreadPoolForeg: type=1400 audit(0.0:3945302): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=18257 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-09 15:14:46.311 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:46.311 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:46.311 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:46.323 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:46.337   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:46.363   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 3 lines
+12-09 15:14:46.458   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:46.738  1606  2116 I InputReader: Input event: device=4 type=0x0001 code=0x014a value=0x00000001 when=1142965161043000
+12-09 15:14:46.738  1606  2116 I InputReader: Touch event's action is 0x0 (deviceType=0) [pCnt=1, s=0.8699 ] when=1142965161043000
+12-09 15:14:46.739  1606  2115 I InputDispatcher: Delivering touch to (242ee5f NavigationBar0 (server)):  action: 0x4, 
+12-09 15:14:46.739  1606  2115 I InputDispatcher: Delivering touch to (733a112 NotificationShade (server)):  action: 0x0, 
+12-09 15:14:46.796  1606  2116 I InputReader: Input event: device=4 type=0x0001 code=0x014a value=0x00000000 when=1142965218755000
+12-09 15:14:46.796  1606  2116 I InputReader: Touch event's action is 0x1 (deviceType=0) [pCnt=1, s=] when=1142965218755000
+12-09 15:14:46.797  1606  2115 I InputDispatcher: Delivering touch to (733a112 NotificationShade (server)):  action: 0x1, 
+12-09 15:14:46.803   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:47.055   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 30 lines
+12-09 15:14:47.060   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:47.069 12447 12447 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-09 15:14:47.071   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:47.104   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 5 lines
+12-09 15:14:47.109   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:47.119 12447 12447 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-09 15:14:47.121  1606  2719 I InputDispatcher: Focus left window: Window{733a112 u0 NotificationShade} in display 0
+12-09 15:14:47.121  1606  2719 I InputDispatcher: Focus entered window: Window{6e23e11 u0 com.vinsmart.launcher/com.android.searchlauncher.SearchLauncher} in display 0
+12-09 15:14:47.124 12447 12447 D VsmNormalQuickQSHeader: perfLockRelease
+12-09 15:14:47.126   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:47.292   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 10 lines
+12-09 15:14:47.373   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:49.010 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{4fa8b83 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:49.010 12447 12447 W View    : requestLayout() improperly called by com.android.internal.widget.RemeasuringLinearLayout{f818100 V.E...... ......ID 0,0-542,122 #10203b0 android:id/notification_action_list_margin_target} during layout: running second layout pass
+12-09 15:14:49.010 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{5721d39 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:49.021 12447 12447 W View    : requestLayout() improperly called by android.widget.FrameLayout{1edf661 V.E...... ......ID 542,0-674,237 #102029b android:id/expand_button_container} during layout: running second layout pass
+12-09 15:14:49.021 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{4fa8b83 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:49.021 12447 12447 W View    : requestLayout() improperly called by android.widget.FrameLayout{de4480a V.E...... ......ID 542,0-674,144 #102029b android:id/expand_button_container} during layout: running second layout pass
+12-09 15:14:49.021 12447 12447 W View    : requestLayout() improperly called by com.android.internal.widget.RemeasuringLinearLayout{f818100 V.E...... ......ID 0,0-674,122 #10203b0 android:id/notification_action_list_margin_target} during layout: running second layout pass
+12-09 15:14:49.021   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:49.025   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:14:49.108   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:49.973 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:50.419 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:50.419 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:50.419 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:50.423 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:50.437   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:50.441   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:14:50.525   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:52.146  1606  1809 I GnssLocationProvider: Removing location updates from network provider.
+12-09 15:14:52.244 17799 18226 W DirectPushNotificationHandler: Reached stellaPluginStatic
+12-09 15:14:52.244 17799 18226 W DirectStellaPluginImpl: Handling notification
+12-09 15:14:52.245 17799 18226 W DirectStellaPluginImpl: direct notification importance is 4
+12-09 15:14:52.245 17799 17960 E OpenMessageNotificationE2ELogger: Open messaging: flow inactive when logging event notif_enqueued_for_display
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: Failed getting package info
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: android.content.pm.PackageManager$NameNotFoundException: com.facebook.stella
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:212)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:184)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.05ig.A00(:99)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.05ig.A01(:20)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.05fc.A0B(:140)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.05al.A00(:169)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.02X8.A00(:69)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.05fc.A0G(:45)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.05al.A09(:1396)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.0LkJ.FV2(:1154)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.05K7.A01(:286)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.05K7.A03(:351)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.05Bh.FV1(:116)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at com.instagram.direct.realtime.iris.delegate.IrisSyncMessageObserverCoordinator$onDirectMessageUpserted$1.invokeSuspend(:15)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at com.instagram.direct.realtime.iris.delegate.IrisSyncMessageObserverCoordinator$onDirectMessageUpserted$1.invoke(:10)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.util.MDCoreSerialExecutorV1$enqueue$job$1.invokeSuspend(:35)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01GL.resumeWith(:15)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01Ht.run(:197)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.03ac.execute(:0)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01sr.A06(:6)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.02al.A00(:47)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.02ai.A01(:6)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.08gh.A0F(:2)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01IF.A00(:24)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01IF.EmU(:20)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.08JB.invokeSuspend(:422)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01GL.resumeWith(:15)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01Ht.run(:197)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.03ac.execute(:0)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01sr.A06(:6)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.02cb.A01(:191)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.02cb.AhJ(:2)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.03an.A0F(:147)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.03an.A00(:227)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.03an.Hwg(:104)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.util.MDCoreSerialExecutorV1.enqueue(:71)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.045d.FV1(:22)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.04Vu.Gsk(:733)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.06jb.A04(:86)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.043j.A01(:43)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.043j.CnY(:210)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.orchestrator.MDCoreDeltaProcessor.A01(:601)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.orchestrator.MDCoreDeltaProcessor.A08(:423)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.orchestrator.MDCoreDeltaHandlingOrchestrator$createDeltaRoutingResultAndEnqueueOnCoordinatorPerThread$5.invokeSuspend(:232)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.orchestrator.MDCoreDeltaHandlingOrchestrator$createDeltaRoutingResultAndEnqueueOnCoordinatorPerThread$5.invoke(:10)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.08Gw.invokeSuspend(:524)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.08Gw.invoke(:27)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at com.meta.mdcore.util.MDCoreSerialExecutorV1$enqueue$job$1.invokeSuspend(:35)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01GL.resumeWith(:15)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01Ht.run(:197)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.01sh.A01(:0)
+12-09 15:14:52.246 17799 18226 E StellaIntentHelper: 	at X.03iu.run(:100)
+12-09 15:14:52.247 17799 18226 E StellaIntentHelper: Failed getting package info
+12-09 15:14:52.247 17799 18226 W DirectStellaPluginImpl: Meets min version: false || min version bypass: false
+12-09 15:14:52.296 32340 19498 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2997532485]
+12-09 15:14:52.301  2722  6777 D androidtc: Initializing SystemTextClassifier, type = System
+12-09 15:14:52.305 32340 19494 W ChimeraUtils: Module com.google.android.gms.gcm missing resource null(0)
+12-09 15:14:52.311 32340 19494 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 2996872500]
+12-09 15:14:52.314  1606  1827 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:52.314  1606  1827 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:52.314  1606  1827 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:52.317  1606  2719 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:52.317  1606  2719 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:52.317  1606  2719 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:52.325  1606  2719 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:52.325  1606  2719 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:52.325  1606  2719 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:52.332 17799 17960 E OpenMessageNotificationE2ELogger: Open messaging: flow inactive when rendering for 340282366841710301244276178882170795706_33145185269377624513482946991095808_41_51140412729
+12-09 15:14:52.351 17799 19556 W soft_error.cpp: [pando::graphql::PandoGraphQLRequestHybrid::assertValid] : Using a PandoGraphQLRequest after it has been consumed. Query name is AckPushIrisCursorMutation
+12-09 15:14:52.360 17799 19556 E OpenMessageNotificationE2ELogger: Open messaging: flow inactive when rendering for 6622ec4284bdeHc1ba19c00H0H29
+12-09 15:14:52.516 12447 12447 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.instagram.android|64278|direct|52003183616;thread_id:340282366841710301244276178882170795706|11638
+12-09 15:14:52.538   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:52.538   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:14:52.542   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:52.585 12447 12447 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-09 15:14:52.586 12447 12447 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-09 15:14:52.612 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{4fa8b83 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:52.612 12447 12447 W View    : requestLayout() improperly called by com.android.internal.widget.RemeasuringLinearLayout{f818100 V.E...... ......ID 0,0-440,122 #10203b0 android:id/notification_action_list_margin_target} during layout: running second layout pass
+12-09 15:14:52.612 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{23505f1 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:52.623   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:52.689   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 4 lines
+12-09 15:14:52.693   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:52.695  2638  3327 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:52.703   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:52.787   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 16 lines
+12-09 15:14:52.791   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:52.797 32340 32340 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-09 15:14:52.803   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:53.003   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 36 lines
+12-09 15:14:53.006   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:53.009   943   943 D vendor.qti.vibrator: QTI Vibrator off
+12-09 15:14:53.010 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:53.020   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:53.224   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 27 lines
+12-09 15:14:53.307   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:54.532 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:54.532 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:54.532 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:54.549 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:54.553   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:54.574   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 4 lines
+12-09 15:14:54.659   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:55.379  1606  4328 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:55.379  1606  4328 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:55.379  1606  4328 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:55.385  1606  4328 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:55.385  1606  4328 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:55.385  1606  4328 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:55.401  1606  4328 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:55.401  1606  4328 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:55.401  1606  4328 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:55.511  2638  3327 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:14:56.543  1606 10821 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:56.543  1606 10821 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:56.543  1606 10821 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:57.627  1606 10821 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:14:57.627  1606 10821 D CompatibilityInfo: applicationDensity - 303
+12-09 15:14:57.627  1606 10821 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:14:57.642 32340 19411 E Icing   : Failed to remove thing with error code :error uri not found
+12-09 15:14:58.285 12447 12447 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-09 15:14:58.304 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{4fa8b83 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:58.304 12447 12447 W View    : requestLayout() improperly called by com.android.internal.widget.RemeasuringLinearLayout{f818100 V.E...... ......ID 0,0-440,122 #10203b0 android:id/notification_action_list_margin_target} during layout: running second layout pass
+12-09 15:14:58.304 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{23505f1 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:58.319 12447 12447 W View    : requestLayout() improperly called by android.widget.FrameLayout{1edf661 V.E...... ......ID 542,0-674,287 #102029b android:id/expand_button_container} during layout: running second layout pass
+12-09 15:14:58.319 12447 12447 W View    : requestLayout() improperly called by android.widget.LinearLayout{4fa8b83 VFE...C.. ......ID 117,0-655,72 #102025b android:id/conversation_header} during layout: running second layout pass
+12-09 15:14:58.319 12447 12447 W View    : requestLayout() improperly called by android.widget.FrameLayout{de4480a V.E...... ......ID 440,0-674,144 #102029b android:id/expand_button_container} during layout: running second layout pass
+12-09 15:14:58.319 12447 12447 W View    : requestLayout() improperly called by com.android.internal.widget.RemeasuringLinearLayout{f818100 V.E...... ......ID 0,0-674,122 #10203b0 android:id/notification_action_list_margin_target} during layout: running second layout pass
+12-09 15:14:58.320   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:58.637   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 39 lines
+12-09 15:14:58.642   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:58.645 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:14:58.645 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:14:58.645 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:14:58.654   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:58.670   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 2 lines
+12-09 15:14:58.674   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:58.674 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:14:58.686   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:58.753   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 9 lines
+12-09 15:14:58.758   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:58.766 12447 12447 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-09 15:14:58.770   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:58.792   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 2 lines
+12-09 15:14:58.908   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:14:59.005 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:15:00.032 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:15:00.037   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:15:00.056   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 5 lines
+12-09 15:15:00.141   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:15:00.632  2638  3327 E PhoneInterfaceManager: ISoftSimService null
+12-09 15:15:02.040 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:15:02.757 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:15:02.757 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:15:02.757 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:15:02.776 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:15:02.787   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:15:02.791   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:15:02.875   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:15:03.580 17799 17941 E msys    : E[N mns:TigonMNS]onResolverSuccess(504)=>Cache refresh succeeded with system DNS resolver. IP count: 2
+12-09 15:15:03.588 17799 17941 I chatty  : uid=11638(com.instagram.android) MNSEventLoop1 identical 4 lines
+12-09 15:15:03.591 17799 17941 E msys    : E[N mns:TigonMNS]onResolverSuccess(504)=>Cache refresh succeeded with system DNS resolver. IP count: 2
+12-09 15:15:04.522  1606  1827 D CompatibilityInfo: mCompatibilityFlags - 0
+12-09 15:15:04.522  1606  1827 D CompatibilityInfo: applicationDensity - 303
+12-09 15:15:04.522  1606  1827 D CompatibilityInfo: applicationScale - 1.0
+12-09 15:15:06.624 32340 32340 W PerfettoTrace: type=1400 audit(0.0:3945303): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=18257 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-09 15:15:06.868 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:15:06.868 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:15:06.868 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:15:06.875 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:15:06.887   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:15:06.891   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:15:06.974   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:15:07.237 31927 32007 D WM-DelayedWorkTracker: Scheduling work e6eb7377-8ddb-455f-a9c9-7e1e97ef5a36
+12-09 15:15:07.238 31927 32007 D WM-GreedyScheduler: Starting tracking for e6eb7377-8ddb-455f-a9c9-7e1e97ef5a36
+12-09 15:15:07.243 31927 32001 D WM-WorkConstraintsTrack: NetworkRequestConstraintController send initial capabilities
+12-09 15:15:07.245 31927 32001 D WM-GreedyScheduler: Constraints not met: Cancelling work ID WorkGenerationalId(workSpecId=e6eb7377-8ddb-455f-a9c9-7e1e97ef5a36, generation=9303)
+12-09 15:14:52.504  1606  1606 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-09 15:15:07.569  1606  1815 E Watchdog: !@Sync 38072 [1142985991] FD count : 531
+12-09 15:15:07.809 32340 32340 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-09 15:15:10.977 12517 12517 D DeviceStatisticsService: chargerType=2 batteryLevel=45 totalBatteryCapacity=4799300
+12-09 15:15:10.978 12517 12517 D DeviceInfoHidlClient: isPowerInfoNeverSent()=true
+12-09 15:15:10.978 12517 12517 D DeviceInfoHidlClient: getPowerInfoSupportStatus()=-1
+12-09 15:15:10.991 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
+12-09 15:15:11.004   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:15:11.008   909   909 I chatty  : uid=1000(system) composer@2.4-se identical 1 line
+12-09 15:15:11.092   909   909 E qdmetadata: paramType 2048 not supported
+12-09 15:15:12.627 17799 17853 W stagram.androi: Profile data size exceeds 500000 bytes. It has 626182 bytes.
+12-09 15:15:14.102 12447 12447 D NavigationModeController: getCurrentInteractionMode: mode=0 contextUser=0
